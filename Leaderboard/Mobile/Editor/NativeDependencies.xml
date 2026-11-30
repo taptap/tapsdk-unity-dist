@@ -2,14 +2,15 @@
 <dependencies>
   <androidPackages>
     <repositories>
+      <repository>https://tapsdk-files.tapimg.com/android/maven</repository>
       <repository>https://repo.maven.apache.org/maven2</repository>
     </repositories>
-    <androidPackage spec="com.taptap.sdk:tap-leaderboard-androidx:4.11.2" />
+    <androidPackage spec="com.taptap.sdk:tap-leaderboard-androidx:4.11.3" />
   </androidPackages>
   <iosPods>
     <sources>
       <source>https://github.com/CocoaPods/Specs.git</source>
     </sources>
-    <iosPod addToAllTargets="false" bitcodeEnabled="false" name="TapTapSDK/Leaderboard" version="4.11.2" />
+    <iosPod addToAllTargets="false" bitcodeEnabled="false" name="TapTapSDK/Leaderboard" version="4.11.3" />
   </iosPods>
 </dependencies>

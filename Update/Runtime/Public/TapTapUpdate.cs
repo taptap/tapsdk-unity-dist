@@ -6,7 +6,7 @@ using System;
 namespace TapSDK.Update {
     public class TapTapUpdate {
 
-        public static readonly string Version = "4.11.2";
+        public static readonly string Version = "4.11.3";
         
         static readonly ITapUpdateBridge update;
 

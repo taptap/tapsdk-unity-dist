@@ -2,9 +2,10 @@
 <dependencies>
   <androidPackages>
     <repositories>
+      <repository>https://tapsdk-files.tapimg.com/android/maven</repository>
       <repository>https://repo.maven.apache.org/maven2</repository>
     </repositories>
-    <androidPackage spec="com.taptap.sdk:tap-update:4.11.2" />
+    <androidPackage spec="com.taptap.sdk:tap-update:4.11.3" />
   </androidPackages>
   <iosPods>
     <sources>
